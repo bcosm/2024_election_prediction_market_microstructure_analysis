@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Group-specific results under the DP-GMM classification and three alternative size classifications (analysis sample). Coefficients in cents per million contracts; $p$-values in the DP-GMM column are the full-analysis Benjamini--Hochberg (events) or Holm (Granger) adjusted values quoted in the text; the three alternative-classification columns are adjusted within this table's own families; * marks $p<0.05$.}
+\label{tab:robust}
+\begin{tabular}{lcccccccc}
+\hline
+& \multicolumn{2}{c}{DP-GMM} & \multicolumn{2}{c}{DP-GMM refit} & \multicolumn{2}{c}{80th pct.} & \multicolumn{2}{c}{90th pct.} \\
+Large trades from (contracts) & \multicolumn{2}{c}{705} & \multicolumn{2}{c}{810} & \multicolumn{2}{c}{506} & \multicolumn{2}{c}{1,351} \\
+& DJT & KH & DJT & KH & DJT & KH & DJT & KH \\
+\hline
+Large-trade flow coefficient & 1.24* & 0.95* & 1.23* & 0.96* & 1.22* & 0.94* & 1.26* & 0.97* \\
+Small-trade flow coefficient & 18.6* & 7.0 & 13.3* & 3.8 & 15.2* & -0.1 & 7.1* & -0.4 \\
+Power-law exponent $\delta_L$ & 0.35 & 0.27 & 0.35 & 0.28 & 0.29 & 0.24 & 0.35 & 0.34 \\
+Power-law exponent $\delta_S$ & -0.29 & -0.31 & -0.26 & -0.30 & -0.26 & -0.29 & -0.25 & -0.26 \\
+L$-$S persistence CI ($K{=}100$) covers 0 & yes & yes & yes & yes & yes & yes & yes & yes \\
+First large trade corrective, events (\%) & 73 & 68 & 73 & 67 & 73 & 70 & 71 & 67 \\
+First large trade corrective, controls (\%) & 22 & 24 & 23 & 24 & 23 & 21 & 23 & 27 \\
+Corrective small flow vs.\ controls, $p$ & 0.001 & 0.006 & 0.003 & 0.007 & 0.003 & 0.005 & 0.003 & 0.007 \\
+Corrective large flow vs.\ controls, $p$ & 0.036 & 0.160 & 0.044 & 0.148 & 0.040 & 0.148 & 0.054 & 0.191 \\
+\quad after small-trade-driven events, $p$ & 0.052 & 0.537 & 0.044 & 0.562 & 0.063 & 0.562 & 0.054 & 0.562 \\
+Granger large flow $\to \Delta P$ (lag 5), $p$ & $<$0.001 & 0.032 & $<$0.001 & 0.005 & $<$0.001 & 0.011 & $<$0.001 & 0.001 \\
+Granger small flow $\to \Delta P$ (lag 5), $p$ & 0.523 & 1.000 & 0.242 & 0.182 & 0.260 & 0.260 & 0.260 & 0.260 \\
+Granger $\Delta P \to$ small flow (lag 5), $p$ & 0.053 & 0.061 & 0.005 & 0.003 & 0.011 & $<$0.001 & 0.030 & 0.024 \\
+\hline
+\end{tabular}
+\end{table}

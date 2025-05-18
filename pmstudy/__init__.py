@@ -1,0 +1,1 @@
+"""Analysis pipeline for the 2024 Kalshi presidential-market study."""

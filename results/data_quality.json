@@ -1,0 +1,73 @@
+{
+  "n_trades": 501455,
+  "n_by_market": {
+    "PRES-2024-DJT": 287494,
+    "PRES-2024-KH": 213961
+  },
+  "duplicate_trade_ids": 0,
+  "missing_values": 0,
+  "nonpositive_count": 0,
+  "fractional_count": 0,
+  "price_out_of_range": 0,
+  "yes_plus_no_not_one": 0,
+  "first_trade_utc": "2024-10-04 12:15:05.870113+00:00",
+  "last_trade_utc": "2025-01-20 17:03:38.649664+00:00",
+  "timestamps_not_monotone_in_api_order": 0,
+  "n_pre_call": 404935,
+  "n_pre_call_by_market": {
+    "PRES-2024-DJT": 216751,
+    "PRES-2024-KH": 188184
+  },
+  "n_post_call": 96520,
+  "n_before_open": 0,
+  "volume_pre_call": 393238755.0,
+  "share_volume_pre_call": 0.7341377960021825,
+  "n_election_night_to_call": 135854,
+  "post_call_yes_price_quantiles": {
+    "PRES-2024-DJT": [
+      0.97,
+      0.97,
+      0.99
+    ],
+    "PRES-2024-KH": [
+      0.01,
+      0.01,
+      0.02
+    ]
+  },
+  "share_minutes_with_trade": {
+    "PRES-2024-DJT": 0.5259073367215673,
+    "PRES-2024-KH": 0.46506674539741455
+  },
+  "max_trades_same_timestamp": 209,
+  "tick_test": {
+    "PRES-2024-DJT": {
+      "share_sign_matches_nonzero_tick": 0.9762231460812222,
+      "n_nonzero_ticks": 48829
+    },
+    "PRES-2024-KH": {
+      "share_sign_matches_nonzero_tick": 0.9613274043237617,
+      "n_nonzero_ticks": 42278
+    }
+  },
+  "fills_vs_orders": {
+    "n_fills": 404935,
+    "n_inferred_orders": 378674,
+    "share_fills_sharing_timestamp_and_side": 0.08985145764134984,
+    "share_orders_with_multiple_fills": 0.02673275693604525,
+    "max_fills_per_order": 209,
+    "fill_size_quantiles_50_80_90_99": [
+      160.0,
+      506.0,
+      1351.0,
+      14496.0
+    ],
+    "order_size_quantiles_50_80_90_99": [
+      161.0,
+      500.0,
+      1250.0,
+      13297.430000000168
+    ],
+    "timestamps_with_both_sides": 0
+  }
+}
