@@ -61,7 +61,7 @@ Finally, bivariate Granger causality tests were conducted on stationary time ser
 #### 3.1.1 Trade-Size Segmentation
 Using the segmentation method outlined in 2.1, it was found that large trades had mean and median sizes of $5543$ and $1697$ contracts, with these being $117$ and $89$ for small trades.
 
-<p align="center"><img src="./figures/fig1_dpgmm_sizes.png" width="80%"></p>
+<p align="center"><img src="./figures/fig1_dpgmm_sizes.png" alt="DP-GMM segmentation of log trade size" width="80%"></p>
 
 Figure 1: *DP-GMM segmentation of log(trade_size) for all 501,455 collected PRES-2024-DJT and PRES-2024-KH trades (densities scaled by group share). Dashed lines: large-trade thresholds of the alternative classifications.*
 
@@ -90,7 +90,7 @@ Table 1: *Group-specific results under the DP-GMM classification and three alter
 #### 3.1.2 Contemporaneous Price Association
 The least-squares regression yielded a DJT large-trade flow coefficient of 1.24 cents per million contracts (95% CI [0.74, 1.74]) with a p-value of <0.001, with the small-trade coefficient for this market being 18.63 ($p$ <0.001). For the KH market, the large-trade flow coefficient was 0.95 (95% CI [0.53, 1.36]) with a p-value of <0.001, with small trades having a flow coefficient of 7.03 with a p-value of 0.226. Net flows explained little of the variance of price changes ($R^2$ of 0.010 and 0.006). Replacing each group's net flow with its order imbalance (net flow divided by total volume in the minute) raised $R^2$ to 0.068 and 0.074, with coefficients of similar magnitude for the two groups (0.13 cents for large and 0.17 for small trades per unit of imbalance in DJT; 0.15 and 0.18 in KH). With 5- and 15-minute bars, the large-trade coefficient remained significantly positive in 20 of 20 specifications at each frequency, while the small-trade coefficient was never significantly positive and was negative in 17 of 20 15-minute specifications. These are associations: they do not identify the causal price impact of trades, since flow and prices may both respond to news. Power Law analysis yielded small- and large-trade slopes of -0.29 (95% CI [-0.33, -0.24]) and 0.35 ([0.20, 0.50]) respectively for the DJT market, and -0.31 ([-0.36, -0.26]) and 0.27 ([0.14, 0.41]) respectively for the KH market.
 
-<p align="center"><img src="./figures/fig3_impact.png" width="80%"></p>
+<p align="center"><img src="./figures/fig3_impact.png" alt="Mean sign-aligned price change versus net flow" width="80%"></p>
 
 Figure 2: *Mean sign-aligned one-minute YES-price change vs. absolute net signed flow in (a, left) the DJT and (b, right) the KH market, in equal-count bins, with fitted power-law exponents $\delta$ for small-trade, large-trade and total flow.*
 
@@ -99,7 +99,7 @@ As you can see in Figure 2(a), the DJT market exhibits a negative slope for smal
 #### 3.1.3 Price Persistence
 Median persistence ratios, computed on trades whose initial move was at least two cents so the ratio does not divide by a very small first move, were consistently less than 1.0 for both markets, both groups of trades, and across horizons K=20,50,100 trades. In the DJT market, the median large- and small-trade persistence values were equal (0.50) at all windows, and their distributions were not found to be significantly different at windows of 20 and 100 trades (Mann-Whitney U $p=0.162$ and $p=0.795$), though they differed at 50 trades ($p=0.003$). In the KH market, the medians were also equal (0.50), and the distributions did not differ significantly at any window ($p=0.188$, 0.261 and 0.170). These Mann-Whitney tests treat overlapping trade windows as independent and therefore overstate significance. A direct measure gives the same picture: the mean price move in the trade's direction for a large or small trade was 0.25 and 0.25 cents in DJT (0.26 and 0.25 in KH), and it had fully reversed by five trades (Figure 3). The bootstrap 95% confidence intervals for the large–small difference in persistence included zero at every horizon (at 100 trades: DJT [-0.12, 0.05], KH [-0.10, 0.05]). Without quote data, part of the first-trade move may be bid–ask bounce. The ratios also count each individual fill as a separate observation: about 9% of fills share a timestamp and taker side, consistent with one order split across several prints, so the persistence estimates are per-fill rather than per-order.
 
-<p align="center"><img src="./figures/fig4_persistence.png" width="80%"></p>
+<p align="center"><img src="./figures/fig4_persistence.png" alt="Mean price change after large and small trades" width="80%"></p>
 
 Figure 3: *Mean sign-aligned YES-price change $K$ trades after large and small trades ($K=1, 5, 20, 50, 100$; log scale), with 95% bootstrap confidence bands, for (left) the PRES-2024-DJT market and (right) the PRES-2024-KH market.*
 
